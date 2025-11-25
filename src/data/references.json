@@ -1,0 +1,58 @@
+{
+  "test_emocional": [
+    {
+      "cita": "World Health Organization. (2021). Mental health atlas 2020. WHO.",
+      "url": "https://www.who.int/publications/i/item/9789240036703"
+    },
+    {
+      "cita": "American Psychological Association. (2020). Stress in America™ 2020: A National Mental Health Crisis. APA.",
+      "url": "https://www.apa.org/news/press/releases/stress/2020/report-october"
+    },
+    {
+      "cita": "Mental Health America. (2021). The State of Mental Health in America. MHA.",
+      "url": "https://mhanational.org/issues/state-mental-health-america"
+    }
+  ],
+  "test_academico": [
+    {
+      "cita": "Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura. (2020). Global education monitoring report 2020. UNESCO.",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000373718"
+    },
+    {
+      "cita": "Organización para la Cooperación y el Desarrollo Económicos. (2019). PISA 2018 Results. OECD.",
+      "url": "https://www.oecd.org/pisa/publications/pisa-2018-results.htm"
+    },
+    {
+      "cita": "National Center for Education Statistics. (2020). The Condition of Education 2020. U.S. Department of Education.",
+      "url": "https://nces.ed.gov/pubsearch/pubsinfo.asp?pubid=2020144"
+    }
+  ],
+  "test_resiliencia": [
+    {
+      "cita": "American Psychological Association. (2020). The road to resilience. APA.",
+      "url": "https://www.apa.org/topics/resilience"
+    },
+    {
+      "cita": "Southwick, S. M., et al. (2014). Resilience definitions, theory, and challenges. European Journal of Psychotraumatology.",
+      "url": "https://doi.org/10.3402/ejpt.v5.25338"
+    },
+    {
+      "cita": "Centers for Disease Control and Prevention. (2020). Coping with stress. CDC.",
+      "url": "https://www.cdc.gov/coronavirus/2019-ncov/daily-life-coping/managing-stress-anxiety.html"
+    }
+  ],
+  "test_vocacional": [
+    {
+      "cita": "Super, D. E. (1990). A life-span, life-space approach to career development. Jossey-Bass.",
+      "url": null
+    },
+    {
+      "cita": "Holland, J. L. (1997). Making vocational choices: A theory of vocational personalities and work environments.",
+      "url": null
+    },
+    {
+      "cita": "World Bank. (2019). World Development Report 2019: The Changing Nature of Work.",
+      "url": "https://www.worldbank.org/en/publication/wdr2019"
+    }
+  ]
+}

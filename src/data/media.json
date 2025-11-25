@@ -1,0 +1,122 @@
+{
+  "recursos": [
+    {
+      "id": 1,
+      "titulo": "Manejo de la ansiedad en adolescentes",
+      "tipo": "video",
+      "url": "https://www.youtube.com/embed/n0Ra15fYy0Q",
+      "fuente": "Ministerio de Salud del Perú – Red Nacional de Telesalud",
+      "descripcion": "Charla en video sobre qué es la ansiedad en adolescentes y estrategias prácticas para manejarla."
+    },{
+      "id": 2,
+      "titulo": "Meditación guiada para dormir mejor",
+      "tipo": "audio",
+      "url": "../audios/a1.mp3",
+      "fuente": "Audio Relax (Uso libre)",
+      "descripcion": "Audio instrumental suave para ayudar a relajar la mente antes de dormir."
+    },
+    {
+      "id": 3,
+      "titulo": "Técnicas de estudio para secundaria (12–18 años)",
+      "tipo": "video",
+      "url": "https://www.youtube.com/embed/cmPjjhRCQms",
+      "fuente": "Canal educativo en YouTube",
+      "descripcion": "Video que explica paso a paso varias técnicas de estudio para organizar el tiempo y mejorar el rendimiento escolar."
+    },
+    {
+      "id": 4,
+      "titulo": "Convención sobre los Derechos del Niño – Versión amigable",
+      "tipo": "documento",
+      "url": "https://www.unicef.org/peru/media/18161/file/35A%C3%91OSCONVENCION_Castellano_Quechua_Shipibo.pdf.pdf",
+      "fuente": "UNICEF Perú",
+      "descripcion": "Página oficial con versión amigable en español y lenguas originarias de la Convención sobre los Derechos del Niño."
+    },
+    {
+      "id": 5,
+      "titulo": "Mejora tu Autoestima",
+      "tipo": "video",
+      "url": "https://www.youtube.com/embed/n-vHqJ1xbdE?si=ccZICRBw1bP9st_N",
+      "fuente": "Tele IEC Infosalud Minsa",
+      "descripcion": "Video psicoeducativo sobre qué es la autoestima y cómo fortalecerla en la adolescencia."
+    },
+    {
+      "id": 6,
+      "titulo": "Música para estudiar y concentrarse",
+      "tipo": "audio",
+      "url": "../audios/Celestia.mp3",
+      "fuente": "Playlist \"Estudio y Concentración\"",
+      "descripcion": "Lista de reproducción instrumental diseñada para acompañar sesiones de estudio, lectura o trabajo."
+    },
+    {
+      "id": 7,
+      "titulo": "Guía de prevención de la violencia en el noviazgo",
+      "tipo": "documento",
+      "url": "https://generoymetodologias.org/media/publicaciones/archivos/Es_amor_lo_que_siento_guia_de_prevencion_de_la_violencia_de_gener_V8Kg4Cy.pdf",
+      "fuente": "Guía \"Es amor lo que siento\"",
+      "descripcion": "Guía en PDF orientada a adolescentes para reconocer señales de violencia en el noviazgo y promover relaciones sanas."
+    },
+    {
+      "id": 8,
+      "titulo": "Ejercicio de respiración 4-7-8 para el estrés",
+      "tipo": "video",
+      "url": "https://www.youtube.com/embed/OMoRh6bqSHo",
+      "fuente": "USCRI – recurso en español",
+      "descripcion": "Video corto que enseña la técnica de respiración 4-7-8 para reducir la ansiedad y calmarte en momentos de tensión."
+    },
+    {
+      "id": 9,
+      "titulo": "¿Cómo elegir una carrera que te apasione?",
+      "tipo": "video",
+      "url": "https://www.youtube.com/embed/QvdEulHTKr8",
+      "fuente": "Logros Perú – Charla de orientación vocacional",
+      "descripcion": "Charla sobre pasos y recomendaciones para descubrir tu vocación y elegir una carrera acorde a tus intereses."
+    },{
+      "id": 10,
+      "titulo": "Podcast: Historias de resiliencia",
+      "tipo": "audio",
+      "url": "../audios/A3.mp3",
+      "fuente": "Historias de Vida (Simulado)",
+      "descripcion": "Relato sonoro inspirador sobre la superación de dificultades."
+    },
+    {
+      "id": 11,
+      "titulo": "Guías alimentarias para la población peruana",
+      "tipo": "documento",
+      "url": "https://drive.google.com/file/d/1Mhkgt_J4pH1eaapP6vlbTEdVJK7NETQ5/view?usp=sharing",
+      "fuente": "Instituto Nacional de Salud (INS) – Perú",
+      "descripcion": "Documento oficial con recomendaciones sobre alimentación saludable para mantener energía y buena salud."
+    },
+    {
+      "id": 12,
+      "titulo": "Yoga suave para principiantes (10 minutos)",
+      "tipo": "video",
+      "url": "https://www.youtube.com/embed/kNrhj6mlEgk",
+      "fuente": "Clase de yoga en YouTube",
+      "descripcion": "Rutina breve de yoga suave para estirar el cuerpo, soltar tensiones y relajarte, ideal si recién empiezas."
+    },
+    {
+      "id": 13,
+      "titulo": "Cómo hacer un currículum sin experiencia",
+      "tipo": "video",
+      "url": "https://www.youtube.com/embed/lDhOVbR_4Kg",
+      "fuente": "Canal de orientación laboral en YouTube",
+      "descripcion": "Guía paso a paso para crear tu primer currículum vitae aunque aún no tengas experiencia laboral formal."
+    },
+    {
+      "id": 14,
+      "titulo": "Afirmaciones positivas diarias",
+      "tipo": "audio",
+      "url": "../audios/a4.mp3",
+      "fuente": "Podcast \"Afirmaciones Positivas\"",
+      "descripcion": "Audios con afirmaciones positivas para mejorar tu autoestima, tu enfoque y tu bienestar emocional día a día."
+    },
+    {
+      "id": 15,
+      "titulo": "Guía de Primeros Auxilios Psicológicos",
+      "tipo": "documento",
+      "url": "https://www.undp.org/sites/g/files/zskgke326/files/2023-01/Guia%20de%20Primeros%20Auxilios%20Psicol%C3%B3gicos_Integra.pdf",
+      "fuente": "OPS / OMS",
+      "descripcion": "Guía de la Organización Panamericana de la Salud sobre cómo brindar apoyo emocional básico en situaciones de crisis."
+    }
+  ]
+}

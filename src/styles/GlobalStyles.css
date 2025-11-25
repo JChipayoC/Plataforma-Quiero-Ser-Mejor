@@ -1,0 +1,137 @@
+/* /src/styles/GlobalStyles.css */
+
+:root {
+    /* PALETA DE COLORES (Según imagen proporcionada) */
+    --azul-principal: #106efc;   /* Títulos, botones, bordes destacados */
+    --azul-hover: #3b89ff;       /* Hover de botones / interacción */
+    --azul-suave: #b6e0f2;       /* Fondo de contenedores de respuesta */
+    --gris-secundario: #6c757d;  /* Texto auxiliar o notas pequeñas */
+    --blanco: #ffffff;           /* Fondos, contraste y texto */
+    
+    /* Variables funcionales */
+    --color-fondo-body: #f8f9fa; /* Un gris muy claro para el fondo general */
+    --color-texto-principal: #212529;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-fondo-body);
+    color: var(--color-texto-principal);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Títulos con el Azul Principal */
+h1, h2, h3 {
+    color: var(--azul-principal);
+}
+
+/* Botones Estándar */
+button, .btn-primary {
+    background-color: var(--azul-principal);
+    color: var(--blanco);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .btn-primary:hover {
+    background-color: var(--azul-hover);
+}
+
+/* Grid Responsivo (RNF3) */
+.module-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+@media (min-width: 768px) {
+    .module-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 1024px) {
+    .module-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Tarjetas Generales */
+.card-base {
+    background-color: var(--blanco);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card-base:hover {
+    transform: translateY(-5px);
+    border-color: var(--azul-principal); /* Borde destacado al interactuar */
+}
+
+
+/* AGREGAR ESTO PARA EL DIRECTORIO 3x3 */
+.directory-grid {
+    display: grid;
+    gap: 20px; /* AUMENTADO: Antes era 25px. Esto separa las tarjetas. */
+    width: 100%;
+    padding-bottom: 50px; /* Espacio extra al final antes del footer */
+}
+
+/* Móvil: 1 columna */
+@media (max-width: 767px) {
+    .directory-grid {
+        grid-template-columns: 1fr;
+        gap: 20px; /* En móvil dejamos menos espacio para aprovechar pantalla */
+    }
+}
+
+/* Tablet: 2 columnas */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .directory-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* PC/Desktop: 3 COLUMNAS */
+@media (min-width: 1024px) {
+    .directory-grid {
+        grid-template-columns: repeat(3, 1fr);
+        /* Aquí tomará el gap: 40px definido arriba */
+    }
+}
+
+/* Asegúrate también de que la tarjeta tenga fondo blanco y sombra para diferenciarse del fondo */
+.card-service {
+    background-color: var(--blanco);
+    border-radius: 12px;
+    padding: 25px; /* Aumentar relleno interno */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); /* Sombra un poco más marcada */
+    border: 1px solid #f0f0f0;
+    
+    height: 80%; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-service:hover {
+    transform: translateY(-8px); /* Sube un poco más al pasar el mouse */
+    box-shadow: 0 12px 25px rgba(16, 110, 252, 0.2);
+    border-color: var(--azul-principal);
+}

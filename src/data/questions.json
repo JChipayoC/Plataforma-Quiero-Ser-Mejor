@@ -1,0 +1,7503 @@
+{
+  "test_emocional": [
+    {
+      "id": "EMO1",
+      "pregunta": "¿Con qué frecuencia te sientes motivada o con energía durante la semana?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO2",
+      "pregunta": "¿Qué tan bien manejas el estrés cuando algo sale mal?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Muy mal"
+        },
+        {
+          "valor": 2,
+          "texto": "Mal"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy bien"
+        }
+      ]
+    },
+    {
+      "id": "EMO3",
+      "pregunta": "¿Sientes que tienes a alguien de confianza para hablar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nadie"
+        },
+        {
+          "valor": 2,
+          "texto": "Casi nadie"
+        },
+        {
+          "valor": 3,
+          "texto": "Una persona"
+        },
+        {
+          "valor": 4,
+          "texto": "Algunas personas"
+        },
+        {
+          "valor": 5,
+          "texto": "Muchas personas"
+        }
+      ]
+    },
+    {
+      "id": "EMO4",
+      "pregunta": "¿Te sientes abrumada o con ansiedad sin razón aparente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO5",
+      "pregunta": "¿Te tomas tiempo para ti misma (descanso, hobby)?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO6",
+      "pregunta": "¿Cómo valoras tu nivel de autoestima hoy?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Muy bajo"
+        },
+        {
+          "valor": 2,
+          "texto": "Bajo"
+        },
+        {
+          "valor": 3,
+          "texto": "Medio"
+        },
+        {
+          "valor": 4,
+          "texto": "Alto"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy alto"
+        }
+      ]
+    },
+    {
+      "id": "EMO7",
+      "pregunta": "¿Logras dormir bien y descansar lo suficiente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO8",
+      "pregunta": "¿Cómo te afectan las críticas negativas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me destruyen"
+        },
+        {
+          "valor": 2,
+          "texto": "Me afectan mucho"
+        },
+        {
+          "valor": 3,
+          "texto": "Me incomodan"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 5,
+          "texto": "Aprendo de ellas"
+        }
+      ]
+    },
+    {
+      "id": "EMO9",
+      "pregunta": "¿Te resulta fácil decir 'no' cuando es necesario?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Muy difícil"
+        },
+        {
+          "valor": 2,
+          "texto": "Difícil"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Fácil"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy fácil"
+        }
+      ]
+    },
+    {
+      "id": "EMO10",
+      "pregunta": "¿Te sientes optimista sobre tu futuro?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nada optimista"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco optimista"
+        },
+        {
+          "valor": 3,
+          "texto": "Neutral"
+        },
+        {
+          "valor": 4,
+          "texto": "Optimista"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy optimista"
+        }
+      ]
+    },
+    {
+      "id": "EMO11",
+      "pregunta": "¿Te comparas negativamente con otras personas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO12",
+      "pregunta": "¿Eres capaz de identificar qué emoción sientes ahora mismo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO13",
+      "pregunta": "¿Sientes que tus opiniones son respetadas por los demás?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO14",
+      "pregunta": "¿Pides ayuda cuando realmente la necesitas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO15",
+      "pregunta": "¿Disfrutas de las actividades que realizas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO16",
+      "pregunta": "¿Sientes culpa por cosas que no puedes controlar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO17",
+      "pregunta": "¿Te sientes segura en el lugar donde vives?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Muy insegura"
+        },
+        {
+          "valor": 2,
+          "texto": "Insegura"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Segura"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy segura"
+        }
+      ]
+    },
+    {
+      "id": "EMO18",
+      "pregunta": "¿Cómo describirías tu nivel de energía hoy?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Muy bajo"
+        },
+        {
+          "valor": 2,
+          "texto": "Bajo"
+        },
+        {
+          "valor": 3,
+          "texto": "Medio"
+        },
+        {
+          "valor": 4,
+          "texto": "Alto"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy alto"
+        }
+      ]
+    },
+    {
+      "id": "EMO19",
+      "pregunta": "¿Sientes que tienes metas claras en tu vida?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Ninguna"
+        },
+        {
+          "valor": 2,
+          "texto": "Pocas"
+        },
+        {
+          "valor": 3,
+          "texto": "Algunas"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastantes"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy claras"
+        }
+      ]
+    },
+    {
+      "id": "EMO20",
+      "pregunta": "¿Te perdonas a ti misma cuando cometes errores?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO21",
+      "pregunta": "¿Sientes que explotas de ira fácilmente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO22",
+      "pregunta": "¿Te sientes sola aunque estés rodeada de gente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO23",
+      "pregunta": "¿Te resulta difícil concentrarte en tus tareas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO24",
+      "pregunta": "¿Sientes que eres una persona valiosa?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO25",
+      "pregunta": "¿Te preocupa excesivamente lo que piensen los demás?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO26",
+      "pregunta": "¿Sientes que tienes control sobre tu vida?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Totalmente"
+        }
+      ]
+    },
+    {
+      "id": "EMO27",
+      "pregunta": "¿Te cuesta levantarte de la cama por desánimo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO28",
+      "pregunta": "¿Eres capaz de expresar tus sentimientos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO29",
+      "pregunta": "¿Tienes cambios de humor muy bruscos durante el día?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO30",
+      "pregunta": "¿Sientes gratitud por las cosas buenas de tu vida?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO31",
+      "pregunta": "¿Te asusta pensar en el futuro?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nada"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 1,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO32",
+      "pregunta": "¿Sientes que encajas en tu grupo de amigos/compañeras?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO33",
+      "pregunta": "¿Te criticas duramente cuando cometes un error?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO34",
+      "pregunta": "¿Tienes pesadillas o sueños angustiantes?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO35",
+      "pregunta": "¿Te sientes capaz de resolver tus propios problemas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO36",
+      "pregunta": "¿Evitas situaciones sociales por miedo o vergüenza?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO37",
+      "pregunta": "¿Te sientes agotada emocionalmente al final del día?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO38",
+      "pregunta": "¿Sientes envidia de la vida de los demás?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO39",
+      "pregunta": "¿Crees que las cosas mejorarán en el futuro?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Dudo mucho"
+        },
+        {
+          "valor": 3,
+          "texto": "Tal vez"
+        },
+        {
+          "valor": 4,
+          "texto": "Probablemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Seguro que sí"
+        }
+      ]
+    },
+    {
+      "id": "EMO40",
+      "pregunta": "¿Te sientes apoyada por tu familia o entorno cercano?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO41",
+      "pregunta": "¿Lloras con facilidad sin saber exactamente por qué?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO42",
+      "pregunta": "¿Te cuesta mucho tomar decisiones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO43",
+      "pregunta": "¿Sientes que nadie te entiende?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO44",
+      "pregunta": "¿Te sientes orgullosa de quién eres?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO45",
+      "pregunta": "¿Sufres dolores de cabeza o estómago cuando estás nerviosa?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO46",
+      "pregunta": "¿Te ríes y diviertes con frecuencia?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO47",
+      "pregunta": "¿Guardas rencor cuando alguien te ofende?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO48",
+      "pregunta": "¿Te sientes presionada por cumplir las expectativas de otros?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 1,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO49",
+      "pregunta": "¿Eres capaz de relajarte cuando te lo propones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO50",
+      "pregunta": "¿Sientes un vacío interior persistente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO51",
+      "pregunta": "¿Te molesta excesivamente recibir órdenes?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 1,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO52",
+      "pregunta": "¿Sientes que tu vida tiene un propósito?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO53",
+      "pregunta": "¿Te alimentas de forma balanceada y saludable?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO54",
+      "pregunta": "¿Haces ejercicio físico al menos una vez por semana?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO55",
+      "pregunta": "¿Te sientes cómoda con tu imagen corporal?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Totalmente"
+        }
+      ]
+    },
+    {
+      "id": "EMO56",
+      "pregunta": "¿Tienes pensamientos negativos repetitivos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO57",
+      "pregunta": "¿Te sientes culpable si te tomas un descanso?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO58",
+      "pregunta": "¿Confías en tu capacidad para aprender cosas nuevas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO59",
+      "pregunta": "¿Te sientes amada por las personas que te rodean?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO60",
+      "pregunta": "¿Te cuesta mantener la atención en una conversación?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO61",
+      "pregunta": "¿Te sientes impaciente si las cosas no salen rápido?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO62",
+      "pregunta": "¿Buscas complacer a todos, incluso a tu pesar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO63",
+      "pregunta": "¿Te sientes decepcionada de ti misma?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO64",
+      "pregunta": "¿Te da miedo estar sola?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nada"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 1,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO65",
+      "pregunta": "¿Te sientes atrapada en tu situación actual?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO66",
+      "pregunta": "¿Celebras tus pequeños logros cotidianos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO67",
+      "pregunta": "¿Te sientes irritada con facilidad?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO68",
+      "pregunta": "¿Crees que mereces ser feliz?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No lo creo"
+        },
+        {
+          "valor": 2,
+          "texto": "Dudo"
+        },
+        {
+          "valor": 3,
+          "texto": "Tal vez"
+        },
+        {
+          "valor": 4,
+          "texto": "Probablemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sin duda"
+        }
+      ]
+    },
+    {
+      "id": "EMO69",
+      "pregunta": "¿Te sientes motivada al comenzar el día?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO70",
+      "pregunta": "¿Te cuesta dejar ir errores del pasado?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 1,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO71",
+      "pregunta": "¿Te sientes segura expresando tu opinión?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO72",
+      "pregunta": "¿Sientes que tienes mala suerte en la vida?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO73",
+      "pregunta": "¿Te consideras una persona emocionalmente fuerte?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy fuerte"
+        }
+      ]
+    },
+    {
+      "id": "EMO74",
+      "pregunta": "¿Te permites llorar cuando lo necesitas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO75",
+      "pregunta": "¿Te sientes juzgada constantemente por los demás?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO76",
+      "pregunta": "¿Eres capaz de ver el lado positivo de las situaciones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO77",
+      "pregunta": "¿Te aburres con facilidad de todo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO78",
+      "pregunta": "¿Sientes que hay cosas que te inspiran?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Ninguna"
+        },
+        {
+          "valor": 2,
+          "texto": "Pocas"
+        },
+        {
+          "valor": 3,
+          "texto": "Algunas"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastantes"
+        },
+        {
+          "valor": 5,
+          "texto": "Muchas"
+        }
+      ]
+    },
+    {
+      "id": "EMO79",
+      "pregunta": "¿Crees en tus propias capacidades?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO80",
+      "pregunta": "¿Te sientes en paz contigo misma?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO81",
+      "pregunta": "¿Sientes que la vida no tiene sentido?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO82",
+      "pregunta": "¿Te cuesta mostrar afecto físico (abrazos)?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nada"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 1,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO83",
+      "pregunta": "¿Te sientes rechazada socialmente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO84",
+      "pregunta": "¿Te paraliza el miedo a fallar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO85",
+      "pregunta": "¿Te sientes escuchada cuando hablas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO86",
+      "pregunta": "¿Te sientes inútil en ocasiones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO87",
+      "pregunta": "¿Te ilusiona comenzar nuevos proyectos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO88",
+      "pregunta": "¿Te sientes inferior a las personas que te rodean?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO89",
+      "pregunta": "¿Te cuesta perdonar a quienes te han herido?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nada"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 1,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO90",
+      "pregunta": "¿Te sientes protegida y cuidada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO91",
+      "pregunta": "¿Te sientes capaz de adaptarte a los cambios?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Totalmente"
+        }
+      ]
+    },
+    {
+      "id": "EMO92",
+      "pregunta": "¿Te sientes satisfecha con lo que has logrado hasta ahora?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "EMO93",
+      "pregunta": "¿Te sientes desconectada de la realidad a veces?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO94",
+      "pregunta": "¿Sientes que eres una carga para los demás?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO95",
+      "pregunta": "¿Te sientes libre de ser tú misma?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO96",
+      "pregunta": "¿Tienes esperanza en que tus sueños se cumplirán?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Ninguna"
+        },
+        {
+          "valor": 2,
+          "texto": "Poca"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Mucha"
+        }
+      ]
+    },
+    {
+      "id": "EMO97",
+      "pregunta": "¿Te sientes capaz de dar y recibir amor?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO98",
+      "pregunta": "¿Sientes que eres dueña de tus propias decisiones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "EMO99",
+      "pregunta": "¿Te sientes en armonía con tu entorno?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Totalmente"
+        }
+      ]
+    },
+    {
+      "id": "EMO100",
+      "pregunta": "¿Cómo calificarías tu bienestar emocional general?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Muy malo"
+        },
+        {
+          "valor": 2,
+          "texto": "Malo"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bueno"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy bueno"
+        }
+      ]
+    }
+  ],
+  "test_academico": [
+    {
+      "id": "ACA1",
+      "categoria": "Hábitos",
+      "pregunta": "¿Tienes un horario fijo para estudiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA2",
+      "categoria": "Hábitos",
+      "pregunta": "¿Tu lugar de estudio está ordenado?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, es un caos"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco ordenado"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante ordenado"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, impecable"
+        }
+      ]
+    },
+    {
+      "id": "ACA3",
+      "categoria": "Hábitos",
+      "pregunta": "¿Tomas apuntes durante las clases?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Casi nunca"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA4",
+      "categoria": "Hábitos",
+      "pregunta": "¿Repasas lo aprendido el mismo día?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Casi siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA5",
+      "categoria": "Hábitos",
+      "pregunta": "¿Te distraes fácilmente con el celular al estudiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, muchísimo"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 5,
+          "texto": "No, lo apago"
+        }
+      ]
+    },
+    {
+      "id": "ACA6",
+      "categoria": "Hábitos",
+      "pregunta": "¿Dejas las tareas para el último momento?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, siempre"
+        },
+        {
+          "valor": 2,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 5,
+          "texto": "No, planifico"
+        }
+      ]
+    },
+    {
+      "id": "ACA7",
+      "categoria": "Hábitos",
+      "pregunta": "¿Tienes todos los materiales necesarios antes de empezar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, me paro a buscar"
+        },
+        {
+          "valor": 2,
+          "texto": "Me faltan varios"
+        },
+        {
+          "valor": 3,
+          "texto": "La mayoría"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi todos"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, todo listo"
+        }
+      ]
+    },
+    {
+      "id": "ACA8",
+      "categoria": "Hábitos",
+      "pregunta": "¿Duermes bien antes de un examen?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, me desvelo"
+        },
+        {
+          "valor": 2,
+          "texto": "Duermo poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Duermo bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, descanso perfecto"
+        }
+      ]
+    },
+    {
+      "id": "ACA9",
+      "categoria": "Hábitos",
+      "pregunta": "¿Haces esquemas o resúmenes para estudiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, solo leo"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA10",
+      "categoria": "Hábitos",
+      "pregunta": "¿Te alimentas antes de ir a estudiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA11",
+      "categoria": "Atención",
+      "pregunta": "¿Entiendes las instrucciones a la primera?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, me cuesta"
+        },
+        {
+          "valor": 2,
+          "texto": "Pocas veces"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, claramente"
+        }
+      ]
+    },
+    {
+      "id": "ACA12",
+      "categoria": "Atención",
+      "pregunta": "¿Pierdes el hilo de la explicación del profesor?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 2,
+          "texto": "A menudo"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 5,
+          "texto": "Casi nunca"
+        }
+      ]
+    },
+    {
+      "id": "ACA13",
+      "categoria": "Atención",
+      "pregunta": "¿Te cuesta concentrarte si hay ruido?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Mucho, imposible"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 3,
+          "texto": "Un poco"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi nada"
+        },
+        {
+          "valor": 5,
+          "texto": "Me concentro igual"
+        }
+      ]
+    },
+    {
+      "id": "ACA14",
+      "categoria": "Atención",
+      "pregunta": "¿Preguntas cuando tienes dudas en clase?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca, me da pena"
+        },
+        {
+          "valor": 2,
+          "texto": "Casi nunca"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA15",
+      "categoria": "Atención",
+      "pregunta": "¿Te sientes aburrida en clase frecuentemente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        },
+        {
+          "valor": 2,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Pocas veces"
+        },
+        {
+          "valor": 5,
+          "texto": "Casi nunca"
+        }
+      ]
+    },
+    {
+      "id": "ACA16",
+      "categoria": "Atención",
+      "pregunta": "¿Terminas las tareas que empiezas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Casi nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Pocas veces"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA17",
+      "categoria": "Atención",
+      "pregunta": "¿Identificas las ideas principales de un texto?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me cuesta mucho"
+        },
+        {
+          "valor": 2,
+          "texto": "Me cuesta un poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Fácilmente"
+        }
+      ]
+    },
+    {
+      "id": "ACA18",
+      "categoria": "Atención",
+      "pregunta": "¿Recuerdas lo que estudiaste la semana pasada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Algo"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Casi todo"
+        }
+      ]
+    },
+    {
+      "id": "ACA19",
+      "categoria": "Atención",
+      "pregunta": "¿Participas voluntariamente en clase?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA20",
+      "categoria": "Atención",
+      "pregunta": "¿Te sientes capaz de explicar un tema a una compañera?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, imposible"
+        },
+        {
+          "valor": 2,
+          "texto": "Difícilmente"
+        },
+        {
+          "valor": 3,
+          "texto": "Tal vez"
+        },
+        {
+          "valor": 4,
+          "texto": "Probablemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, seguro"
+        }
+      ]
+    },
+    {
+      "id": "ACA21",
+      "categoria": "Motivación",
+      "pregunta": "¿Te gusta aprender cosas nuevas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Depende del tema"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, mucho"
+        }
+      ]
+    },
+    {
+      "id": "ACA22",
+      "categoria": "Motivación",
+      "pregunta": "¿Sientes que lo que aprendes es útil?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nada útil"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco útil"
+        },
+        {
+          "valor": 3,
+          "texto": "Algo útil"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante útil"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy útil"
+        }
+      ]
+    },
+    {
+      "id": "ACA23",
+      "categoria": "Motivación",
+      "pregunta": "¿Te desanimas si sacas una mala nota?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me rindo"
+        },
+        {
+          "valor": 2,
+          "texto": "Me afecta mucho"
+        },
+        {
+          "valor": 3,
+          "texto": "Me pongo triste"
+        },
+        {
+          "valor": 4,
+          "texto": "Me molesta poco"
+        },
+        {
+          "valor": 5,
+          "texto": "Intento mejorar"
+        }
+      ]
+    },
+    {
+      "id": "ACA24",
+      "categoria": "Motivación",
+      "pregunta": "¿Tienes una meta académica (terminar el año, carrera)?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No sé"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy vaga"
+        },
+        {
+          "valor": 3,
+          "texto": "Tengo dudas"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante definida"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, clara"
+        }
+      ]
+    },
+    {
+      "id": "ACA25",
+      "categoria": "Motivación",
+      "pregunta": "¿Estudias solo por obligación o porque quieres?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Solo obligación"
+        },
+        {
+          "valor": 2,
+          "texto": "Mayormente obligación"
+        },
+        {
+          "valor": 3,
+          "texto": "Ambos"
+        },
+        {
+          "valor": 4,
+          "texto": "Mayormente gusto"
+        },
+        {
+          "valor": 5,
+          "texto": "Me gusta"
+        }
+      ]
+    },
+    {
+      "id": "ACA26",
+      "categoria": "Motivación",
+      "pregunta": "¿Te sientes orgullosa de tus logros escolares?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA27",
+      "categoria": "Motivación",
+      "pregunta": "¿Buscas información extra sobre temas que te interesan?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA28",
+      "categoria": "Motivación",
+      "pregunta": "¿Te comparas negativamente con tus compañeras?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, siempre"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy seguido"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 5,
+          "texto": "No, me enfoco en mí"
+        }
+      ]
+    },
+    {
+      "id": "ACA29",
+      "categoria": "Motivación",
+      "pregunta": "¿Crees que eres inteligente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Normal"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí"
+        }
+      ]
+    },
+    {
+      "id": "ACA30",
+      "categoria": "Motivación",
+      "pregunta": "¿Te visualizas graduándote?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No lo veo"
+        },
+        {
+          "valor": 2,
+          "texto": "Lo dudo"
+        },
+        {
+          "valor": 3,
+          "texto": "Espero que sí"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi seguro"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, seguro"
+        }
+      ]
+    },
+    {
+      "id": "ACA31",
+      "categoria": "Lectura",
+      "pregunta": "¿Lees libros fuera de lo obligatorio?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Casi nunca"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA32",
+      "categoria": "Lectura",
+      "pregunta": "¿Comprendes lo que lees a la primera?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, debo releer mucho"
+        },
+        {
+          "valor": 2,
+          "texto": "Me cuesta"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA33",
+      "categoria": "Lectura",
+      "pregunta": "¿Conoces el significado de la mayoría de palabras que lees?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, muy pocas"
+        },
+        {
+          "valor": 2,
+          "texto": "Pocas"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "La mayoría"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, casi todas"
+        }
+      ]
+    },
+    {
+      "id": "ACA34",
+      "categoria": "Lectura",
+      "pregunta": "¿Te gusta escribir tus ideas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Lo odio"
+        },
+        {
+          "valor": 2,
+          "texto": "No me gusta"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Me gusta"
+        },
+        {
+          "valor": 5,
+          "texto": "Me encanta"
+        }
+      ]
+    },
+    {
+      "id": "ACA35",
+      "categoria": "Lectura",
+      "pregunta": "¿Tienes buena ortografía?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Mala"
+        },
+        {
+          "valor": 2,
+          "texto": "Regular tirando a mala"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Buena"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy buena"
+        }
+      ]
+    },
+    {
+      "id": "ACA36",
+      "categoria": "Lectura",
+      "pregunta": "¿Puedes hacer un resumen de un texto fácilmente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me cuesta mucho"
+        },
+        {
+          "valor": 2,
+          "texto": "Me cuesta algo"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, fácil"
+        }
+      ]
+    },
+    {
+      "id": "ACA37",
+      "categoria": "Lectura",
+      "pregunta": "¿Lees las noticias o artículos de interés?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, diario"
+        }
+      ]
+    },
+    {
+      "id": "ACA38",
+      "categoria": "Lectura",
+      "pregunta": "¿Te cansas o te da sueño al leer?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Siempre"
+        },
+        {
+          "valor": 2,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 5,
+          "texto": "No, nunca"
+        }
+      ]
+    },
+    {
+      "id": "ACA39",
+      "categoria": "Lectura",
+      "pregunta": "¿Visitas la biblioteca (física o virtual)?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA40",
+      "categoria": "Lectura",
+      "pregunta": "¿Consideras que tienes buen vocabulario?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Pobre"
+        },
+        {
+          "valor": 2,
+          "texto": "Limitado"
+        },
+        {
+          "valor": 3,
+          "texto": "Normal"
+        },
+        {
+          "valor": 4,
+          "texto": "Bueno"
+        },
+        {
+          "valor": 5,
+          "texto": "Amplio"
+        }
+      ]
+    },
+    {
+      "id": "ACA41",
+      "categoria": "Matemática",
+      "pregunta": "¿Te sientes ansiosa con los números?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Mucho, pánico"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 3,
+          "texto": "Un poco"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi nada"
+        },
+        {
+          "valor": 5,
+          "texto": "Nada"
+        }
+      ]
+    },
+    {
+      "id": "ACA42",
+      "categoria": "Matemática",
+      "pregunta": "¿Sabes las operaciones básicas (suma, resta, mult, div)?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me cuesta mucho"
+        },
+        {
+          "valor": 2,
+          "texto": "Me cuesta algo"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, muy bien"
+        }
+      ]
+    },
+    {
+      "id": "ACA43",
+      "categoria": "Matemática",
+      "pregunta": "¿Usas las matemáticas en tu vida diaria (compras)?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Evito hacerlo"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA44",
+      "categoria": "Matemática",
+      "pregunta": "¿Entiendes los gráficos y tablas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Algo"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, perfectamente"
+        }
+      ]
+    },
+    {
+      "id": "ACA45",
+      "categoria": "Matemática",
+      "pregunta": "¿Resuelves problemas de lógica fácilmente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, difícil"
+        },
+        {
+          "valor": 2,
+          "texto": "Me cuesta"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, fácil"
+        }
+      ]
+    },
+    {
+      "id": "ACA46",
+      "categoria": "Matemática",
+      "pregunta": "¿Pides ayuda cuando no entiendes un ejercicio?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA47",
+      "categoria": "Matemática",
+      "pregunta": "¿Crees que 'eres mala' para las matemáticas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, pésima"
+        },
+        {
+          "valor": 2,
+          "texto": "Sí, un poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "No mucho"
+        },
+        {
+          "valor": 5,
+          "texto": "No, soy capaz"
+        }
+      ]
+    },
+    {
+      "id": "ACA48",
+      "categoria": "Matemática",
+      "pregunta": "¿Te gusta jugar juegos de estrategia o números?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, los odio"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Me gustan"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, me encantan"
+        }
+      ]
+    },
+    {
+      "id": "ACA49",
+      "categoria": "Matemática",
+      "pregunta": "¿Revisas tus resultados para ver si son correctos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA50",
+      "categoria": "Matemática",
+      "pregunta": "¿Te rindes rápido si un problema es difícil?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, al instante"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 5,
+          "texto": "No, insisto"
+        }
+      ]
+    },
+    {
+      "id": "ACA51",
+      "categoria": "Social",
+      "pregunta": "¿Te gusta trabajar en equipo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Lo odio"
+        },
+        {
+          "valor": 2,
+          "texto": "Prefiero sola"
+        },
+        {
+          "valor": 3,
+          "texto": "Me da igual"
+        },
+        {
+          "valor": 4,
+          "texto": "Me gusta"
+        },
+        {
+          "valor": 5,
+          "texto": "Me encanta"
+        }
+      ]
+    },
+    {
+      "id": "ACA52",
+      "categoria": "Social",
+      "pregunta": "¿Respetas las opiniones de tus compañeras?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me cuesta mucho"
+        },
+        {
+          "valor": 2,
+          "texto": "A veces cuesta"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA53",
+      "categoria": "Social",
+      "pregunta": "¿Cumples con tu parte en los trabajos grupales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 2,
+          "texto": "A veces no"
+        },
+        {
+          "valor": 3,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA54",
+      "categoria": "Social",
+      "pregunta": "¿Te llevas bien con tus profesores?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Mal"
+        },
+        {
+          "valor": 2,
+          "texto": "No muy bien"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy bien"
+        }
+      ]
+    },
+    {
+      "id": "ACA55",
+      "categoria": "Social",
+      "pregunta": "¿Ayudas a otros compañeros si lo necesitan?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA56",
+      "categoria": "Social",
+      "pregunta": "¿Te sientes incluida en tu grupo de clase?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Excluida"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco incluida"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Incluida"
+        },
+        {
+          "valor": 5,
+          "texto": "Muy incluida"
+        }
+      ]
+    },
+    {
+      "id": "ACA57",
+      "categoria": "Social",
+      "pregunta": "¿Sabes escuchar sin interrumpir?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, interrumpo"
+        },
+        {
+          "valor": 2,
+          "texto": "Me cuesta"
+        },
+        {
+          "valor": 3,
+          "texto": "Intento"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, sé escuchar"
+        }
+      ]
+    },
+    {
+      "id": "ACA58",
+      "categoria": "Social",
+      "pregunta": "¿Eres puntual al llegar a clase?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA59",
+      "categoria": "Social",
+      "pregunta": "¿Cuidas el material del aula?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, me da igual"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA60",
+      "categoria": "Social",
+      "pregunta": "¿Resuelves conflictos hablando?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, peleando"
+        },
+        {
+          "valor": 2,
+          "texto": "Gritando"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, dialogando"
+        }
+      ]
+    },
+    {
+      "id": "ACA61",
+      "categoria": "Tecnología",
+      "pregunta": "¿Sabes buscar información en internet?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No sé"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Un poco"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, muy bien"
+        }
+      ]
+    },
+    {
+      "id": "ACA62",
+      "categoria": "Tecnología",
+      "pregunta": "¿Distingues una noticia falsa de una real?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No"
+        },
+        {
+          "valor": 2,
+          "texto": "Difícilmente"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, seguro"
+        }
+      ]
+    },
+    {
+      "id": "ACA63",
+      "categoria": "Tecnología",
+      "pregunta": "¿Usas la computadora/celular para estudiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Solo jugar"
+        },
+        {
+          "valor": 2,
+          "texto": "Mayormente jugar"
+        },
+        {
+          "valor": 3,
+          "texto": "Ambos"
+        },
+        {
+          "valor": 4,
+          "texto": "Mayormente estudio"
+        },
+        {
+          "valor": 5,
+          "texto": "Para estudiar"
+        }
+      ]
+    },
+    {
+      "id": "ACA64",
+      "categoria": "Tecnología",
+      "pregunta": "¿Sabes usar Word o programas de texto?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Básico"
+        },
+        {
+          "valor": 4,
+          "texto": "Intermedio"
+        },
+        {
+          "valor": 5,
+          "texto": "Avanzado"
+        }
+      ]
+    },
+    {
+      "id": "ACA65",
+      "categoria": "Tecnología",
+      "pregunta": "¿Cuidas tu privacidad en redes sociales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, pública"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, mucho"
+        }
+      ]
+    },
+    {
+      "id": "ACA66",
+      "categoria": "Tecnología",
+      "pregunta": "¿Te interesa aprender sobre ciencia/tecnología?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Un poco"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, mucho"
+        }
+      ]
+    },
+    {
+      "id": "ACA67",
+      "categoria": "Tecnología",
+      "pregunta": "¿Sabes enviar un correo electrónico formal?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No"
+        },
+        {
+          "valor": 2,
+          "texto": "Con dificultad"
+        },
+        {
+          "valor": 3,
+          "texto": "Creo que sí"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi seguro"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, perfectamente"
+        }
+      ]
+    },
+    {
+      "id": "ACA68",
+      "categoria": "Tecnología",
+      "pregunta": "¿Te distraes demasiado con las redes sociales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, todo el tiempo"
+        },
+        {
+          "valor": 2,
+          "texto": "Sí, mucho"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 5,
+          "texto": "No, lo controlo"
+        }
+      ]
+    },
+    {
+      "id": "ACA69",
+      "categoria": "Tecnología",
+      "pregunta": "¿Organizas tus archivos digitales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Es un caos"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco ordenado"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante ordenado"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, organizado"
+        }
+      ]
+    },
+    {
+      "id": "ACA70",
+      "categoria": "Tecnología",
+      "pregunta": "¿Usas aplicaciones educativas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA71",
+      "categoria": "Futuro",
+      "pregunta": "¿Sabes qué te gustaría estudiar o trabajar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Ni idea"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy confuso"
+        },
+        {
+          "valor": 3,
+          "texto": "Tengo dudas"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi decidido"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, claro"
+        }
+      ]
+    },
+    {
+      "id": "ACA72",
+      "categoria": "Futuro",
+      "pregunta": "¿Conoces tus talentos principales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, ninguno"
+        },
+        {
+          "valor": 2,
+          "texto": "Pocos"
+        },
+        {
+          "valor": 3,
+          "texto": "Algunos"
+        },
+        {
+          "valor": 4,
+          "texto": "La mayoría"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, todos"
+        }
+      ]
+    },
+    {
+      "id": "ACA73",
+      "categoria": "Futuro",
+      "pregunta": "¿Te esfuerzas por mejorar tus debilidades?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, me rindo"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA74",
+      "categoria": "Futuro",
+      "pregunta": "¿Buscas consejos de orientación vocacional?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, busco ayuda"
+        }
+      ]
+    },
+    {
+      "id": "ACA75",
+      "categoria": "Futuro",
+      "pregunta": "¿Crees que el estudio te ayudará a progresar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No creo"
+        },
+        {
+          "valor": 2,
+          "texto": "Dudo mucho"
+        },
+        {
+          "valor": 3,
+          "texto": "Tal vez"
+        },
+        {
+          "valor": 4,
+          "texto": "Probablemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Seguro que sí"
+        }
+      ]
+    },
+    {
+      "id": "ACA76",
+      "categoria": "Futuro",
+      "pregunta": "¿Tienes un modelo a seguir positivo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nadie"
+        },
+        {
+          "valor": 2,
+          "texto": "Casi nadie"
+        },
+        {
+          "valor": 3,
+          "texto": "Uno quizás"
+        },
+        {
+          "valor": 4,
+          "texto": "Algunos"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, varios"
+        }
+      ]
+    },
+    {
+      "id": "ACA77",
+      "categoria": "Futuro",
+      "pregunta": "¿Ahorras o cuidas tu dinero para el futuro?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Gasto todo"
+        },
+        {
+          "valor": 2,
+          "texto": "Ahorro muy poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Intento ahorrar"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, ahorro"
+        }
+      ]
+    },
+    {
+      "id": "ACA78",
+      "categoria": "Futuro",
+      "pregunta": "¿Te imaginas siendo independiente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me da miedo"
+        },
+        {
+          "valor": 2,
+          "texto": "No me veo"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Me gustaría"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, quiero serlo"
+        }
+      ]
+    },
+    {
+      "id": "ACA79",
+      "categoria": "Futuro",
+      "pregunta": "¿Eres constante cuando empiezas un proyecto?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Lo dejo rápido"
+        },
+        {
+          "valor": 2,
+          "texto": "Me cuesta seguir"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, persistente"
+        }
+      ]
+    },
+    {
+      "id": "ACA80",
+      "categoria": "Futuro",
+      "pregunta": "¿Valoras la educación?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Poco o nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Mucho"
+        }
+      ]
+    },
+    {
+      "id": "ACA81",
+      "categoria": "Exámenes",
+      "pregunta": "¿Te pones nerviosa en los exámenes?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Mucho, bloqueo"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 3,
+          "texto": "Un poco"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi nada"
+        },
+        {
+          "valor": 5,
+          "texto": "Controlado"
+        }
+      ]
+    },
+    {
+      "id": "ACA82",
+      "categoria": "Exámenes",
+      "pregunta": "¿Lees bien las preguntas antes de responder?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, me apresuro"
+        },
+        {
+          "valor": 2,
+          "texto": "Pocas veces"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA83",
+      "categoria": "Exámenes",
+      "pregunta": "¿Revisas tu examen antes de entregarlo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA84",
+      "categoria": "Exámenes",
+      "pregunta": "¿Estudias con tiempo o la noche anterior?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Noche anterior"
+        },
+        {
+          "valor": 2,
+          "texto": "Un día antes"
+        },
+        {
+          "valor": 3,
+          "texto": "Unos días antes"
+        },
+        {
+          "valor": 4,
+          "texto": "Semana antes"
+        },
+        {
+          "valor": 5,
+          "texto": "Con mucho tiempo"
+        }
+      ]
+    },
+    {
+      "id": "ACA85",
+      "categoria": "Exámenes",
+      "pregunta": "¿Haces chuletas o trampas en exámenes?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 2,
+          "texto": "A menudo"
+        },
+        {
+          "valor": 3,
+          "texto": "Alguna vez"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi nunca"
+        },
+        {
+          "valor": 5,
+          "texto": "Nunca"
+        }
+      ]
+    },
+    {
+      "id": "ACA86",
+      "categoria": "Exámenes",
+      "pregunta": "¿Si suspendes, buscas saber en qué fallaste?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, lo tiro"
+        },
+        {
+          "valor": 2,
+          "texto": "Pocas veces"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, reviso"
+        }
+      ]
+    },
+    {
+      "id": "ACA87",
+      "categoria": "Exámenes",
+      "pregunta": "¿Te quedas en blanco a menudo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, siempre"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 5,
+          "texto": "Casi nunca"
+        }
+      ]
+    },
+    {
+      "id": "ACA88",
+      "categoria": "Exámenes",
+      "pregunta": "¿Gestionas bien el tiempo durante el examen?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me falta tiempo"
+        },
+        {
+          "valor": 2,
+          "texto": "Ando apurada"
+        },
+        {
+          "valor": 3,
+          "texto": "Justo"
+        },
+        {
+          "valor": 4,
+          "texto": "Bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Me sobra"
+        }
+      ]
+    },
+    {
+      "id": "ACA89",
+      "categoria": "Exámenes",
+      "pregunta": "¿Confías en lo que estudiaste?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Dudo mucho"
+        },
+        {
+          "valor": 2,
+          "texto": "Dudo algo"
+        },
+        {
+          "valor": 3,
+          "texto": "Más o menos"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, confío"
+        }
+      ]
+    },
+    {
+      "id": "ACA90",
+      "categoria": "Exámenes",
+      "pregunta": "¿Celebras cuando sacas buena nota?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Me da igual"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "Un poco"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, mucho"
+        }
+      ]
+    },
+    {
+      "id": "ACA91",
+      "categoria": "Salud",
+      "pregunta": "¿Desayunas antes de ir a clase?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA92",
+      "categoria": "Salud",
+      "pregunta": "¿Bebes agua mientras estudias?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA93",
+      "categoria": "Salud",
+      "pregunta": "¿Haces pausas activas al estudiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, sigo corrido"
+        },
+        {
+          "valor": 2,
+          "texto": "Muy pocas"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Casi siempre"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, regulares"
+        }
+      ]
+    },
+    {
+      "id": "ACA94",
+      "categoria": "Salud",
+      "pregunta": "¿Sientes dolor de cabeza frecuente al leer?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, siempre"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 5,
+          "texto": "No, nunca"
+        }
+      ]
+    },
+    {
+      "id": "ACA95",
+      "categoria": "Salud",
+      "pregunta": "¿Ves bien la pizarra desde tu sitio?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, borroso"
+        },
+        {
+          "valor": 2,
+          "texto": "Con dificultad"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante bien"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, claro"
+        }
+      ]
+    },
+    {
+      "id": "ACA96",
+      "categoria": "Salud",
+      "pregunta": "¿Te sientes con energía en la escuela?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, mucho sueño"
+        },
+        {
+          "valor": 2,
+          "texto": "Poca energía"
+        },
+        {
+          "valor": 3,
+          "texto": "Regular"
+        },
+        {
+          "valor": 4,
+          "texto": "Con energía"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, muy activa"
+        }
+      ]
+    },
+    {
+      "id": "ACA97",
+      "categoria": "Salud",
+      "pregunta": "¿Cargas demasiado peso en la mochila?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, muchísimo"
+        },
+        {
+          "valor": 2,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Poco"
+        },
+        {
+          "valor": 5,
+          "texto": "Solo lo necesario"
+        }
+      ]
+    },
+    {
+      "id": "ACA98",
+      "categoria": "Salud",
+      "pregunta": "¿Haces ejercicio físico regularmente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Nunca"
+        },
+        {
+          "valor": 2,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, siempre"
+        }
+      ]
+    },
+    {
+      "id": "ACA99",
+      "categoria": "Salud",
+      "pregunta": "¿Te enfermas seguido y faltas a clase?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "Sí, muy seguido"
+        },
+        {
+          "valor": 2,
+          "texto": "Frecuentemente"
+        },
+        {
+          "valor": 3,
+          "texto": "A veces"
+        },
+        {
+          "valor": 4,
+          "texto": "Rara vez"
+        },
+        {
+          "valor": 5,
+          "texto": "Casi nunca"
+        }
+      ]
+    },
+    {
+      "id": "ACA100",
+      "categoria": "General",
+      "pregunta": "¿En general, te sientes satisfecha con tu rendimiento?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        {
+          "valor": 1,
+          "texto": "No, nada"
+        },
+        {
+          "valor": 2,
+          "texto": "Poco satisfecha"
+        },
+        {
+          "valor": 3,
+          "texto": "Podría mejorar"
+        },
+        {
+          "valor": 4,
+          "texto": "Bastante"
+        },
+        {
+          "valor": 5,
+          "texto": "Sí, mucho"
+        }
+      ]
+    }
+  ],
+  "test_resiliencia": [
+    {
+      "id": "RES1",
+      "pregunta": "¿Sientes que puedes aprender de los momentos difíciles?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 2, "texto": "Rara vez" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 4, "texto": "Casi siempre" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES2",
+      "pregunta": "¿Te adaptas fácilmente a los cambios inesperados?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Me cuesta mucho" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Fácilmente" }
+      ]
+    },
+    {
+      "id": "RES3",
+      "pregunta": "¿Crees que tienes fortalezas que te ayudan a salir adelante?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí, muchas" }
+      ]
+    },
+    {
+      "id": "RES4",
+      "pregunta": "¿Pides apoyo cuando sientes que no puedes sola?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES5",
+      "pregunta": "¿Te rindes rápidamente si algo no sale como esperabas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES6",
+      "pregunta": "¿Mantienes la esperanza incluso en situaciones complicadas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES7",
+      "pregunta": "¿Buscas soluciones en lugar de quejarte?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES8",
+      "pregunta": "¿Sientes que tienes control sobre tu reacción ante los problemas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES9",
+      "pregunta": "¿Te consideras una persona luchadora?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Muy luchadora" }
+      ]
+    },
+    {
+      "id": "RES10",
+      "pregunta": "¿El miedo al fracaso te paraliza?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES11",
+      "pregunta": "¿Puedes ver el lado positivo de las cosas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES12",
+      "pregunta": "¿Confías en que superarás tus problemas actuales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tengo dudas" },
+        { "valor": 5, "texto": "Confío plenamente" }
+      ]
+    },
+    {
+      "id": "RES13",
+      "pregunta": "¿Te sientes orgullosa de haber superado retos pasados?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí, mucho" }
+      ]
+    },
+    {
+      "id": "RES14",
+      "pregunta": "¿Tienes metas que te motivan a seguir?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Ninguna" },
+        { "valor": 3, "texto": "Algunas" },
+        { "valor": 5, "texto": "Varias" }
+      ]
+    },
+    {
+      "id": "RES15",
+      "pregunta": "¿Te tomas los problemas con sentido del humor a veces?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES16",
+      "pregunta": "¿Eres persistente cuando quieres algo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí, muy persistente" }
+      ]
+    },
+    {
+      "id": "RES17",
+      "pregunta": "¿Te sientes víctima de las circunstancias?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES18",
+      "pregunta": "¿Crees que puedes mejorar tu vida con tus acciones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No lo creo" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Estoy segura" }
+      ]
+    },
+    {
+      "id": "RES19",
+      "pregunta": "¿Te llevas bien contigo misma en soledad?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES20",
+      "pregunta": "¿Aceptas las cosas que no puedes cambiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Me cuesta mucho" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES21",
+      "pregunta": "¿Te sientes capaz de manejar situaciones de mucha presión?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES22",
+      "pregunta": "¿Buscas aprender nuevas habilidades?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES23",
+      "pregunta": "¿Te sientes apoyada por tus amigas o compañeras?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Poco" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "RES24",
+      "pregunta": "¿Sientes que cada día es una nueva oportunidad?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES25",
+      "pregunta": "¿Te paralizas ante un conflicto?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES26",
+      "pregunta": "¿Eres capaz de calmarte cuando estás enojada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Me cuesta" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES27",
+      "pregunta": "¿Te sientes dueña de tu destino?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES28",
+      "pregunta": "¿Evitas los problemas en lugar de afrontarlos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES29",
+      "pregunta": "¿Sientes que has madurado con tus experiencias?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí, mucho" }
+      ]
+    },
+    {
+      "id": "RES30",
+      "pregunta": "¿Te sientes fuerte espiritualmente o interiormente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES31",
+      "pregunta": "¿Te sientes capaz de empezar de nuevo si fracasas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES32",
+      "pregunta": "¿Confías en que el futuro será mejor?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES33",
+      "pregunta": "¿Buscas el lado positivo en situaciones negativas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES34",
+      "pregunta": "¿Te sientes orgullosa de tus logros pasados?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "RES35",
+      "pregunta": "¿Tienes metas claras a pesar de los obstáculos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Algunas" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES36",
+      "pregunta": "¿Te consideras una persona flexible?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES37",
+      "pregunta": "¿Pides ayuda cuando la carga es pesada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES38",
+      "pregunta": "¿Te recuperas rápido de una decepción?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No, tardo mucho" },
+        { "valor": 3, "texto": "Depende" },
+        { "valor": 5, "texto": "Sí, rápido" }
+      ]
+    },
+    {
+      "id": "RES39",
+      "pregunta": "¿Crees que los problemas son temporales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No, son eternos" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí, todo pasa" }
+      ]
+    },
+    {
+      "id": "RES40",
+      "pregunta": "¿Te sientes capaz de manejar el estrés?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES41",
+      "pregunta": "¿Tienes sentido del humor ante la adversidad?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES42",
+      "pregunta": "¿Sientes que tienes control sobre tu vida?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES43",
+      "pregunta": "¿Te motivan los desafíos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Me asustan" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Me motivan" }
+      ]
+    },
+    {
+      "id": "RES44",
+      "pregunta": "¿Eres persistente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES45",
+      "pregunta": "¿Te concentras en lo que puedes cambiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No, me quejo" },
+        { "valor": 3, "texto": "Intento" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES46",
+      "pregunta": "¿Te sientes una superviviente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No, víctima" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES47",
+      "pregunta": "¿Aprendes de tus errores?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No, me culpo" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí, siempre" }
+      ]
+    },
+    {
+      "id": "RES48",
+      "pregunta": "¿Te sientes fuerte emocionalmente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Débil" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Fuerte" }
+      ]
+    },
+    {
+      "id": "RES49",
+      "pregunta": "¿Tienes personas en quien confiar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nadie" },
+        { "valor": 3, "texto": "Pocos" },
+        { "valor": 5, "texto": "Varios" }
+      ]
+    },
+    {
+      "id": "RES50",
+      "pregunta": "¿Te das por vencida fácilmente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES51",
+      "pregunta": "¿Crees que puedes mejorar tu situación?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES52",
+      "pregunta": "¿Te adaptas a nuevas rutinas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Me cuesta" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Fácilmente" }
+      ]
+    },
+    {
+      "id": "RES53",
+      "pregunta": "¿Mantienes la calma en crisis?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No, entro en pánico" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES54",
+      "pregunta": "¿Buscas nuevas oportunidades?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES55",
+      "pregunta": "¿Te sientes dueña de tus emociones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES56",
+      "pregunta": "¿Te paraliza el miedo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES57",
+      "pregunta": "¿Crees en ti misma?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES58",
+      "pregunta": "¿Te sientes capaz de resolver problemas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Con ayuda" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES59",
+      "pregunta": "¿Te afectan demasiado las críticas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "No me afectan" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 1, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "RES60",
+      "pregunta": "¿Te levantas con ánimos de luchar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES61",
+      "pregunta": "¿Eres paciente contigo misma?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES62",
+      "pregunta": "¿Aceptas ayuda de otros?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES63",
+      "pregunta": "¿Te sientes capaz de liderar tu vida?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES64",
+      "pregunta": "¿Ves los obstáculos como retos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No, como barreras" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí, como retos" }
+      ]
+    },
+    {
+      "id": "RES65",
+      "pregunta": "¿Te sientes optimista?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES66",
+      "pregunta": "¿Te perdonas tus fallos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES67",
+      "pregunta": "¿Te sientes segura de tus decisiones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES68",
+      "pregunta": "¿Te gusta aprender cosas nuevas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES69",
+      "pregunta": "¿Te sientes agradecida por lo que tienes?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES70",
+      "pregunta": "¿Te sientes capaz de lograr tus sueños?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES71",
+      "pregunta": "¿Te consideras creativa para solucionar problemas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES72",
+      "pregunta": "¿Te sientes sola ante los problemas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Siempre" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Nunca" }
+      ]
+    },
+    {
+      "id": "RES73",
+      "pregunta": "¿Te cuesta expresar lo que sientes?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Sí, mucho" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "No, lo expreso" }
+      ]
+    },
+    {
+      "id": "RES74",
+      "pregunta": "¿Te sientes capaz de influir en tu entorno?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES75",
+      "pregunta": "¿Te deprimes fácilmente ante un fracaso?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES76",
+      "pregunta": "¿Te sientes preparada para el futuro?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Más o menos" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES77",
+      "pregunta": "¿Confías en tus instintos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES78",
+      "pregunta": "¿Te sientes valiosa?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES79",
+      "pregunta": "¿Te comparas con los demás?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "RES80",
+      "pregunta": "¿Te sientes motivada hoy?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES81",
+      "pregunta": "¿Te sientes capaz de cambiar tu destino?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES82",
+      "pregunta": "¿Te sientes atrapada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 1, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES83",
+      "pregunta": "¿Te sientes escuchada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES84",
+      "pregunta": "¿Te sientes amada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES85",
+      "pregunta": "¿Te sientes respetada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES86",
+      "pregunta": "¿Te sientes útil?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES87",
+      "pregunta": "¿Te sientes libre?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES88",
+      "pregunta": "¿Te sientes feliz?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES89",
+      "pregunta": "¿Te sientes en paz?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES90",
+      "pregunta": "¿Te sientes segura?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES91",
+      "pregunta": "¿Te sientes capaz?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES92",
+      "pregunta": "¿Te sientes fuerte?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES93",
+      "pregunta": "¿Te sientes valiente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES94",
+      "pregunta": "¿Te sientes inteligente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES95",
+      "pregunta": "¿Te sientes creativa?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES96",
+      "pregunta": "¿Te sientes motivada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES97",
+      "pregunta": "¿Te sientes inspirada?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES98",
+      "pregunta": "¿Te sientes orgullosa?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES99",
+      "pregunta": "¿Te sientes agradecida?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "RES100",
+      "pregunta": "¿En general, te sientes una persona resiliente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí, mucho" }
+      ]
+    }
+  ],
+
+  "test_vocacional": [
+    {
+      "id": "VOC1",
+      "pregunta": "¿Tienes una idea clara de qué te gustaría hacer en el futuro?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Ninguna" },
+        { "valor": 3, "texto": "Vaga idea" },
+        { "valor": 5, "texto": "Muy clara" }
+      ]
+    },
+    {
+      "id": "VOC2",
+      "pregunta": "¿Conoces cuáles son tus principales talentos o habilidades?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Algunos" },
+        { "valor": 5, "texto": "Sí, perfectamente" }
+      ]
+    },
+    {
+      "id": "VOC3",
+      "pregunta": "¿Te sientes motivada por aprender un oficio o carrera?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Algo" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC4",
+      "pregunta": "¿Crees que es imposible lograr tus sueños profesionales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "No, es posible" },
+        { "valor": 3, "texto": "Es difícil" },
+        { "valor": 1, "texto": "Sí, imposible" }
+      ]
+    },
+    {
+      "id": "VOC5",
+      "pregunta": "¿Has buscado información sobre carreras o trabajos que te interesan?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "Poco" },
+        { "valor": 5, "texto": "Sí, bastante" }
+      ]
+    },
+    {
+      "id": "VOC6",
+      "pregunta": "¿Te imaginas trabajando en algo que te apasione?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí, siempre" }
+      ]
+    },
+    {
+      "id": "VOC7",
+      "pregunta": "¿Te sientes capaz de aprender cosas nuevas y complejas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Depende" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC8",
+      "pregunta": "¿Te da miedo pensar en tu futuro laboral?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nada" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 1, "texto": "Pánico" }
+      ]
+    },
+    {
+      "id": "VOC9",
+      "pregunta": "¿Sabes dónde buscar becas o apoyo educativo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No sé nada" },
+        { "valor": 3, "texto": "Tengo nociones" },
+        { "valor": 5, "texto": "Sí, sé dónde" }
+      ]
+    },
+    {
+      "id": "VOC10",
+      "pregunta": "¿Crees que el estudio o trabajo te dará independencia?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Dudo" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Seguro que sí" }
+      ]
+    },
+    {
+      "id": "VOC11",
+      "pregunta": "¿Te gusta realizar actividades manuales o técnicas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Más o menos" },
+        { "valor": 5, "texto": "Me encanta" }
+      ]
+    },
+    {
+      "id": "VOC12",
+      "pregunta": "¿Te gusta ayudar a otras personas (perfil social)?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí, es mi vocación" }
+      ]
+    },
+    {
+      "id": "VOC13",
+      "pregunta": "¿Te interesa cómo funcionan los negocios o el dinero?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC14",
+      "pregunta": "¿Disfrutas resolver problemas lógicos o matemáticos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC15",
+      "pregunta": "¿Te atrae el arte, la música o la escritura?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Es mi pasión" }
+      ]
+    },
+    {
+      "id": "VOC16",
+      "pregunta": "¿Eres organizada y te gustan las tareas administrativas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Más o menos" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC17",
+      "pregunta": "¿Tienes alguien que te inspire profesionalmente?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nadie" },
+        { "valor": 3, "texto": "Quizás uno" },
+        { "valor": 5, "texto": "Sí, varios" }
+      ]
+    },
+    {
+      "id": "VOC18",
+      "pregunta": "¿Te sientes apoyada en tus decisiones vocacionales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC19",
+      "pregunta": "¿Estás dispuesta a esforzarte para lograr tus metas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No tengo ganas" },
+        { "valor": 3, "texto": "Depende" },
+        { "valor": 5, "texto": "Totalmente" }
+      ]
+    },
+    {
+      "id": "VOC20",
+      "pregunta": "¿Crees que tienes un lugar en el mundo laboral?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No creo" },
+        { "valor": 3, "texto": "Espero que sí" },
+        { "valor": 5, "texto": "Sí, tengo mucho que dar" }
+      ]
+    },
+    {
+      "id": "VOC21",
+      "pregunta": "¿Te conoces lo suficiente para elegir una carrera?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tengo dudas" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC22",
+      "pregunta": "¿Te da curiosidad aprender cosas nuevas por tu cuenta?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nunca" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Siempre" }
+      ]
+    },
+    {
+      "id": "VOC23",
+      "pregunta": "¿Te sientes capaz de liderar un grupo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC24",
+      "pregunta": "¿Valoras la independencia económica?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Me da igual" },
+        { "valor": 3, "texto": "Es importante" },
+        { "valor": 5, "texto": "Es mi prioridad" }
+      ]
+    },
+    {
+      "id": "VOC25",
+      "pregunta": "¿Sientes que es demasiado tarde para empezar algo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Nunca es tarde" },
+        { "valor": 3, "texto": "A veces pienso eso" },
+        { "valor": 1, "texto": "Sí, es tarde" }
+      ]
+    },
+    {
+      "id": "VOC26",
+      "pregunta": "¿Te gusta trabajar con computadoras y tecnología?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC27",
+      "pregunta": "¿Te ves trabajando al aire libre?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Me da igual" },
+        { "valor": 5, "texto": "Me gustaría" }
+      ]
+    },
+    {
+      "id": "VOC28",
+      "pregunta": "¿Eres buena comunicando tus ideas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Más o menos" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC29",
+      "pregunta": "¿Te sientes confundida con tantas opciones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 5, "texto": "Lo tengo claro" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 1, "texto": "Muy confundida" }
+      ]
+    },
+    {
+      "id": "VOC31",
+      "pregunta": "¿Te gustaría tener tu propio negocio?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC32",
+      "pregunta": "¿Te interesa la ciencia?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC33",
+      "pregunta": "¿Te interesa el arte?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC34",
+      "pregunta": "¿Te interesa la tecnología?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC35",
+      "pregunta": "¿Te interesa ayudar a los demás?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC36",
+      "pregunta": "¿Te gusta trabajar con niños?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC37",
+      "pregunta": "¿Te gusta trabajar con animales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC38",
+      "pregunta": "¿Te gusta cocinar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC39",
+      "pregunta": "¿Te gusta la moda?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC40",
+      "pregunta": "¿Te gusta escribir?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC41",
+      "pregunta": "¿Te gusta dibujar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC42",
+      "pregunta": "¿Te gusta cantar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC43",
+      "pregunta": "¿Te gusta bailar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC44",
+      "pregunta": "¿Te gusta el deporte?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC45",
+      "pregunta": "¿Te gusta viajar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC46",
+      "pregunta": "¿Te gusta organizar eventos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC47",
+      "pregunta": "¿Te gusta vender?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC48",
+      "pregunta": "¿Te gusta investigar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC49",
+      "pregunta": "¿Te gusta enseñar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC50",
+      "pregunta": "¿Te gusta cuidar personas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC51",
+      "pregunta": "¿Te sientes capaz de estudiar una carrera?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC52",
+      "pregunta": "¿Conoces tus derechos laborales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Algunos" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC53",
+      "pregunta": "¿Sabes hacer un currículum?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Más o menos" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC54",
+      "pregunta": "¿Sabes cómo presentarte a una entrevista?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Más o menos" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC55",
+      "pregunta": "¿Te sientes segura para buscar trabajo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC56",
+      "pregunta": "¿Conoces tus fortalezas laborales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Algunas" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC57",
+      "pregunta": "¿Conoces tus debilidades laborales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Algunas" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC58",
+      "pregunta": "¿Sabes trabajar en equipo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC59",
+      "pregunta": "¿Eres puntual?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC60",
+      "pregunta": "¿Eres responsable?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC61",
+      "pregunta": "¿Te adaptas a los cambios en el trabajo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC62",
+      "pregunta": "¿Sabes seguir instrucciones?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC63",
+      "pregunta": "¿Tienes iniciativa?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC64",
+      "pregunta": "¿Eres creativa en el trabajo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC65",
+      "pregunta": "¿Te comunicas bien?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC66",
+      "pregunta": "¿Sabes resolver conflictos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Regular" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC67",
+      "pregunta": "¿Eres honesta?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC68",
+      "pregunta": "¿Eres leal?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC69",
+      "pregunta": "¿Eres respetuosa?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC70",
+      "pregunta": "¿Eres tolerante?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC71",
+      "pregunta": "¿Te gusta aprender?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC72",
+      "pregunta": "¿Te gusta enseñar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC73",
+      "pregunta": "¿Te gusta liderar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC74",
+      "pregunta": "¿Te gusta seguir?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC75",
+      "pregunta": "¿Te gusta trabajar sola?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC76",
+      "pregunta": "¿Te gusta trabajar en grupo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC77",
+      "pregunta": "¿Te gusta trabajar bajo presión?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC78",
+      "pregunta": "¿Te gusta trabajar al aire libre?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC79",
+      "pregunta": "¿Te gusta trabajar en oficina?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC80",
+      "pregunta": "¿Te gusta viajar por trabajo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC81",
+      "pregunta": "¿Te gusta trabajar con números?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC82",
+      "pregunta": "¿Te gusta trabajar con palabras?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC83",
+      "pregunta": "¿Te gusta trabajar con las manos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC84",
+      "pregunta": "¿Te gusta trabajar con máquinas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC85",
+      "pregunta": "¿Te gusta trabajar con ideas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC86",
+      "pregunta": "¿Te gusta trabajar con datos?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC87",
+      "pregunta": "¿Te gusta trabajar con personas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC88",
+      "pregunta": "¿Te gusta trabajar con cosas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC89",
+      "pregunta": "¿Te gusta trabajar con animales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC90",
+      "pregunta": "¿Te gusta trabajar con plantas?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "A veces" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC91",
+      "pregunta": "¿Te sientes preparada para el mundo laboral?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Un poco" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC92",
+      "pregunta": "¿Crees que encontrarás un trabajo que te guste?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC93",
+      "pregunta": "¿Estás dispuesta a seguir estudiando?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Tal vez" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC94",
+      "pregunta": "¿Sabes cómo buscar empleo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Más o menos" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC95",
+      "pregunta": "¿Conoces las bolsas de trabajo?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "No" },
+        { "valor": 3, "texto": "Algunas" },
+        { "valor": 5, "texto": "Sí" }
+      ]
+    },
+    {
+      "id": "VOC96",
+      "pregunta": "¿Tienes contactos laborales?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Ninguno" },
+        { "valor": 3, "texto": "Algunos" },
+        { "valor": 5, "texto": "Varios" }
+      ]
+    },
+    {
+      "id": "VOC97",
+      "pregunta": "¿Te sientes motivada por el dinero?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Algo" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC98",
+      "pregunta": "¿Te sientes motivada por el reconocimiento?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Algo" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC99",
+      "pregunta": "¿Te sientes motivada por ayudar?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Nada" },
+        { "valor": 3, "texto": "Algo" },
+        { "valor": 5, "texto": "Mucho" }
+      ]
+    },
+    {
+      "id": "VOC100",
+      "pregunta": "¿En general, tienes claridad sobre tu futuro vocacional?",
+      "tipo": "opcion_multiple",
+      "opciones": [
+        { "valor": 1, "texto": "Ninguna" },
+        { "valor": 3, "texto": "Poca" },
+        { "valor": 5, "texto": "Mucha" }
+      ]
+    }
+  ]
+}

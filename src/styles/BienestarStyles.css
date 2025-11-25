@@ -1,0 +1,301 @@
+/* --- Variables Adaptadas de la Paleta Principal --- */
+:root {
+    --azul-principal: #106efc; /* Azul principal */
+    --azul-claro-hover: #3b89ff; /* Azul claro hover */
+    --azul-suave-fondo: #b6e0f2; /* Azul suave fondo */
+    --gris-secundario: #6c757d; /* Gris secundario */
+    --blanco: #ffffff;
+    --primary-blue: #106efc; /* Alias */
+    --secondary-blue: #3b89ff; /* Alias */
+    --soft-blue: #b6e0f2; /* Alias */
+    --text-color: #2e2e2e;
+    --font-family: 'Poppins', sans-serif;
+}
+
+/* --- Estilos Base de la Página de Juegos --- */
+.games-page-container {
+    padding: 2rem 1rem;
+    font-family: var(--font-family);
+    background-color: var(--azul-suave-fondo); /* Fondo suave */
+    color: var(--gris-secundario);
+    text-align: center;
+}
+
+.main-header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    color: var(--azul-principal);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 4vw, 1.8rem);
+    font-weight: 600;
+    color: var(--azul-principal);
+    margin-top: 0;
+}
+
+/* --- Contenedor Principal (Grid Layout 3x3 FIX) --- */
+.main-container {
+    display: grid;
+    /* Por defecto: 2 columnas mínimas para tablet */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem; 
+    max-width: 1000px; /* Reducimos el ancho máximo para que el 3x3 se vea mejor */
+    margin: 0 auto;
+}
+
+/* FIX: Forzar 3 columnas rígidas en pantallas grandes */
+@media (min-width: 992px) {
+    .main-container {
+        grid-template-columns: repeat(3, 1fr); 
+    }
+}
+
+/* --- Estilo de Tarjetas --- */
+.card {
+    background: var(--blanco);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--azul-principal);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(16, 110, 252, 0.15);
+}
+
+/* --- Botones y Inputs (Adivina el Número FIX) --- */
+.game-input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+    align-items: center; 
+}
+
+.game-input-group input[type="number"],
+.game-input-group input[type="text"],
+.game-input-group button,
+.card button {
+    padding: 12px;
+    font-size: 1rem;
+    font-family: var(--font-family);
+    border-radius: 8px;
+}
+
+.game-input-group input[type="number"],
+.game-input-group input[type="text"] {
+    flex-grow: 2; /* Permite que el input crezca más */
+    border: 1px solid #ccc;
+    transition: border-color 0.3s ease;
+}
+
+.game-input-group button {
+    flex-grow: 1; 
+    max-width: 150px; /* Limita el ancho del botón "Comprobar" */
+    background-color: var(--azul-principal);
+    color: var(--blanco);
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.game-input-group button:hover,
+.card button:hover {
+    background-color: var(--azul-claro-hover);
+}
+
+/* FIX: Botón de Consejos (para que no ocupe todo el ancho) */
+.wellness-section button {
+    flex-grow: 0; 
+    align-self: center; 
+    width: auto;
+    max-width: 100%;
+}
+
+/* --- Juego de Memoria --- */
+.memory-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 1rem;
+    perspective: 1000px;
+}
+
+.memory-card {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    cursor: pointer;
+}
+
+.memory-card.is-flipped {
+    transform: rotateY(180deg);
+}
+
+.card-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.card-front {
+    background-color: var(--azul-principal);
+}
+
+.card-back {
+    background-color: var(--azul-suave-fondo);
+    border: 2px solid var(--azul-principal);
+    transform: rotateY(180deg);
+}
+
+/* --- Mandala --- */
+.mandala-section {
+    grid-column: 1 / -1; /* CRÍTICO: Asegura que ocupe todo el ancho de la fila */
+}
+
+.mandala-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+#mandala-canvas {
+    background-color: var(--blanco);
+    border: 2px solid var(--azul-principal);
+    border-radius: 8px;
+    cursor: crosshair;
+    touch-action: none;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+/* --- Burbujas --- */
+.bubble-wrap-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.bubble {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: var(--azul-suave-fondo);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    transform: scale(1);
+    opacity: 1;
+}
+
+.bubble:hover {
+    background-color: var(--azul-claro-hover);
+}
+
+.bubble.popped {
+    background-color: #d1d9e2;
+    transform: scale(0.8);
+    opacity: 0.5;
+    cursor: default;
+}
+
+/* --- Juego Ahorcado --- */
+.hangman-word {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 10px;
+    margin: 1.5rem 0;
+    color: var(--primary-blue);
+    word-break: break-all;
+}
+
+.hangman-message {
+    font-weight: bold;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.hangman-input-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 1rem;
+}
+
+.hangman-input {
+    width: 60px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+}
+
+.hangman-guesses {
+    color: var(--gris-secundario);
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.guessed-letter {
+    display: inline-block;
+    padding: 5px 8px;
+    background-color: var(--soft-blue);
+    color: var(--text-color);
+    border-radius: 4px;
+    margin: 2px;
+}
+
+/* --- Trivia --- */
+.trivia-options button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: var(--azul-principal);
+    color: var(--blanco);
+    border: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    text-align: left;
+}
+
+.trivia-options button:hover {
+    background-color: var(--azul-claro-hover);
+}
+
+.trivia-options button.correct {
+    background-color: #28a745;
+    color: white;
+}
+
+.trivia-options button.incorrect {
+    background-color: #dc3545;
+    color: white;
+}
+
+.trivia-feedback {
+    margin-top: 15px;
+    font-weight: bold;
+}
